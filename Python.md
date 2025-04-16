@@ -11,7 +11,8 @@ def main():
 <program here>
 
 if __name__ == '__main__':
-    main()
+
+main()
 
 
 
