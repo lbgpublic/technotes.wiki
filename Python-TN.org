@@ -1,12 +1,12 @@
 Main
 
 You can either
-```
+```python
 if __name__ == '__main__':
 ```
 or 
 
-```
+```python
 def main():
 
 <program here>
