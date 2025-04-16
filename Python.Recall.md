@@ -1,4 +1,4 @@
-# Functions
+### Functions
 ```
 def display_message(animal, food='cheese' ):
     print("hello", animal)
