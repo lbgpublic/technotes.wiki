@@ -44,3 +44,15 @@ you dont have to use key and value, you can use whatever you want, you could equ
 ```
 for k, v in user_0.items()
 ```
+to loop through just the keys use the keys method
+```
+favorite_languages = {
+    'jen': 'python',
+    'sarah': 'c',
+    'edward': 'rust',
+    'phil': 'python',
+    }
+
+for name in favorite_languages.keys():
+    print(name.title())
+```
