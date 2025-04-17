@@ -1,4 +1,4 @@
-### Functions
+## Functions
 ```python
 def display_message(animal, food='cheese' ):
     print("hello", animal)
@@ -95,7 +95,7 @@ pizza = {
  for topping in pizza['toppings']:
     print(f"\t{topping}")
 ```
-Nesting: A dictionary in a dictionary 
+Nesting: A dictionary in a dictionary. 
 You can nest a dictionary in a dictionary but when you do it tends to get very complicated very quickly
 ```python
 users = {
