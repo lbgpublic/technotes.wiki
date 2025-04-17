@@ -1,5 +1,5 @@
 ### Functions
-```
+```python
 def display_message(animal, food='cheese' ):
     print("hello", animal)
     print("eat", food)
@@ -9,21 +9,21 @@ display_message('dog', 'fig')
 display_message('sheep')
 ```
 ### Dictionaries
-```
+```python
 alien_0 = {'colour': 'green', 'points': 5}
 
 print(alien_0['colour'])
 print(alien_0['points'])
 ```
 Adding new values
-```
+```python
 alien_0 = {'color': 'green', 'points': 5}
 
 alien_0['x_position'] = 0
 alien_0['y_position'] = 25
 ```
 Deleteing a Value
-```
+```python
 alien_0 = {'color': 'green', 'points': 5}
 
 del alien_0['points']
