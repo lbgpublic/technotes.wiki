@@ -1,4 +1,4 @@
-## Functions
+# Functions
 ```python
 def display_message(animal, food='cheese' ):
     print("hello", animal)
@@ -8,27 +8,27 @@ display_message(food='chicken', animal='fish')
 display_message('dog', 'fig')
 display_message('sheep')
 ```
-## Dictionaries
+# Dictionaries
 ```python
 alien_0 = {'colour': 'green', 'points': 5}
 
 print(alien_0['colour'])
 print(alien_0['points'])
 ```
-# Adding new values
+## Adding new values
 ```python
 alien_0 = {'color': 'green', 'points': 5}
 
 alien_0['x_position'] = 0
 alien_0['y_position'] = 25
 ```
-# Deleteing a Value
+## Deleteing a Value
 ```python
 alien_0 = {'color': 'green', 'points': 5}
 
 del alien_0['points']
 ```
-# Looping Through a Dictionary
+## Looping Through a Dictionary
 ```
 user_0 = {
     'username': 'efermi',
@@ -69,7 +69,7 @@ print("The following languages have been mentioned:")
 for language in favorite_languages.values():
     print(language.title())
 ```
-# Nesting, list of dictionaries
+## Nesting, list of dictionaries
 ```python
 alien_0 = {'color': 'green', 'points': 5}
 alien_1 = {'color': 'yellow', 'points': 10}
@@ -80,22 +80,22 @@ aliens = [alien_0, alien_1, alien_2]
 for alien in aliens:
     print(alien)
 ```
-# Nesting, a list in a dictionairy
+## Nesting, a list in a dictionairy
+Store information about a pizza being ordered.
 ```
-# Store information about a pizza being ordered.
 pizza = {
     'crust': 'thick',
     'toppings': ['mushrooms', 'extra cheese'],
     }
 
-# Summarize the order.
+Summarize the order.
  print(f"You ordered a {pizza['crust']}-crust pizza "
     "with the following toppings:")
 
  for topping in pizza['toppings']:
     print(f"\t{topping}")
 ```
-# Nesting: A dictionary in a dictionary. 
+## Nesting: A dictionary in a dictionary. 
 You can nest a dictionary in a dictionary but when you do it tends to get very complicated very quickly
 ```python
 users = {
