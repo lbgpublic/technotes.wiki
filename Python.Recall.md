@@ -28,3 +28,15 @@ alien_0 = {'color': 'green', 'points': 5}
 
 del alien_0['points']
 ```
+Looping Through a Dictionary
+```
+user_0 = {
+    'username': 'efermi',
+    'first': 'enrico',
+    'last': 'fermi',
+    }
+
+for key, value in user_0.items():
+    print(f"\nKey: {key}")
+    print(f"Value: {value}")
+```
