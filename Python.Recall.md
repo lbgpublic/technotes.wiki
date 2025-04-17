@@ -40,3 +40,7 @@ for key, value in user_0.items():
     print(f"\nKey: {key}")
     print(f"Value: {value}")
 ```
+you dont have to use key and value, you can use whatever you want, you could equally have used
+```
+for k, v in user_0.items()
+```
