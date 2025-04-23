@@ -1,3 +1,7 @@
+# F-strings
+Good discussion of f-strings
+https://realpython.com/python-f-strings/
+
 # Functions
 ```python
 def display_message(animal, food='cheese' ):
