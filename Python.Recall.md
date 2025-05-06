@@ -12,6 +12,11 @@ display_message(food='chicken', animal='fish')
 display_message('dog', 'fig')
 display_message('sheep')
 ```
+# Lists
+
+bicycles = ['trek', 'cannondale', 'redline', 'specialized']
+
+
 # Dictionaries
 ```python
 alien_0 = {'colour': 'green', 'points': 5}
