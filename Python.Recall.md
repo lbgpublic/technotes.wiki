@@ -13,9 +13,9 @@ display_message('dog', 'fig')
 display_message('sheep')
 ```
 # Lists
-
+```python
 bicycles = ['trek', 'cannondale', 'redline', 'specialized']
-
+```
 
 # Dictionaries
 ```python
