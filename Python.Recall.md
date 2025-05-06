@@ -19,8 +19,14 @@ bicycles = ['trek', 'cannondale', 'redline', 'specialized']
 ```python
 print(bicycles[1])
 ```
-
-
+##Modify existing element
+```python
+bicycles[2] = "bianchi"
+```
+##Two methods for adding new elements
+```python
+bicycles.insert(1, 'salsa')
+```
 # Dictionaries
 ```python
 alien_0 = {'colour': 'green', 'points': 5}
