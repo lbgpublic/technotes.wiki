@@ -19,11 +19,11 @@ bicycles = ['trek', 'cannondale', 'redline', 'specialized']
 ```python
 print(bicycles[1])
 ```
-##Modify existing element
+## Modify existing element
 ```python
 bicycles[2] = "bianchi"
 ```
-##Two methods for adding new elements
+## Two methods for adding new elements
 ```python
 bicycles.insert(1, 'salsa')
 ```
