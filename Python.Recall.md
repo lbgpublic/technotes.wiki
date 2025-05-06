@@ -16,6 +16,10 @@ display_message('sheep')
 ```python
 bicycles = ['trek', 'cannondale', 'redline', 'specialized']
 ```
+```python
+print(bicycles[1])
+```
+
 
 # Dictionaries
 ```python
